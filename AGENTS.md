@@ -25,3 +25,8 @@ O repositório especial `.github` mantém o **perfil público da organização**
 - Nunca inclua segredos, tokens, arquivos `.env` reais, dumps, dados pessoais ou registros empresariais sensíveis no código, issues, PRs ou logs.
 - Consulte os workflows antes de publicar: mudanças só em documentação **podem** disparar CI/build/deploy; não pressuponha filtros como `paths-ignore`.
 - Ao finalizar, relate o que mudou, o que foi efetivamente testado, pendências, branch e PR. Não declare testes/deploy que não foram executados.
+
+## Dependabot e dependências
+
+- O grafo de dependências, os alertas e os PRs de correção de segurança do Dependabot estão habilitados nas configurações do GitHub. Hoje este repositório não tem manifest de pacote ou workflow próprio que justifique `.github/dependabot.yml` para atualizações periódicas.
+- Se forem adicionados manifests ou workflows, configure somente os ecossistemas e diretórios existentes. Revise os PRs gerados, execute as verificações pertinentes e não faça auto-merge ou publicação automática. Nunca inclua credenciais no arquivo de configuração.
